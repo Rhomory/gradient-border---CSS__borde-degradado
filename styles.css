@@ -1,0 +1,149 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #00011A;
+    flex-direction: column;
+}
+/*Titulo*/
+
+.title{
+    color: white;
+    font-size: 48px;
+    text-align: center;
+}
+
+.line{
+    width: 50%;
+    height: 10px;
+
+    /*--*/
+    border: none;
+    border-bottom: 1.8px solid transparent;
+    border-image: linear-gradient(to right, #08F4FA, #4200f973);
+    border-image-slice: 1;
+}
+
+/*Contenedores*/
+.container {
+    margin-top: 200px;
+    width: 80%;
+    height: 50vh;
+    display: flex;
+    gap: 40px;
+}
+
+.card-1{  /*  <---  El la clase se tiene que cambiar a selector o CLASS/ID que estes usando para tu card */
+    width: 30%;                         /*Quitar si se usa en elementor*/
+    height: 400px;                      /*Quitar si se usa en elementor*/
+    /*Estilos de los bordes*/
+    position: relative;
+    border: none;
+    border-top: 1.8px solid transparent;
+    display: inline-block;
+    background: linear-gradient(#00011A 0%, #00011A 100%) padding-box,
+                linear-gradient(45deg, #08F4FA, #4200F9, #08F4FA ) border-box; /*Se cambio a repitio el color para una moejor visualizacion*/
+}
+
+.card-2{
+    width: 30%;                         /*Quitar si se usa en elementor*/
+    height: 400px;                      /*Quitar si se usa en elementor*/
+    /*Estilos de los bordes*/
+    position: relative;
+    display: inline-block;
+    border: none;
+    border-left: 1.8px solid transparent;
+    background: linear-gradient(#00011A 0%, #00011A 100%) padding-box,
+                linear-gradient(0deg, #08F4FA, #4200F9, #00011A) border-box;
+}
+
+.card-3{
+    width: 30%;                         /*Quitar si se usa en elementor*/
+    height: 400px;                      /*Quitar si se usa en elementor*/
+    /*Estilos de los bordes*/
+    position: relative;
+    border: none;
+    border-bottom: 1.8px solid transparent;
+    display: inline-block;
+    background: linear-gradient(#00011A 0%, #00011A 100%) padding-box,
+                linear-gradient(45deg, #08F4FA, #4200F9, #00011A) border-box;
+}
+
+.card-4{
+    width: 30%;                         /*Quitar si se usa en elementor*/
+    height: 400px;                      /*Quitar si se usa en elementor*/
+    /*Estilos de los bordes*/
+    position: relative;
+    display: inline-block;
+    border: none;
+    border-left: 1.8px solid transparent;
+    background: linear-gradient(#00011A 0%, #00011A 100%) padding-box,
+                linear-gradient(0deg, #08F4FA, #4200F9, #00011A) border-box;
+}
+
+
+
+/* Otros estilos*/
+
+.container-2{
+    width: 80%;
+    height: 50vh;
+    display: flex;
+    gap: 40px;
+    margin-top: 50px;
+    padding-bottom: 100px;
+}
+
+.cards-1 {
+    width: 30%;
+    height: 400px;
+    /*Degradados de borde*/
+    position: relative;
+    display: inline-block;
+    background: linear-gradient(#00011A 0%, #00011A 100%) padding-box,
+                linear-gradient(180deg, #08F4FA, #4200F9, #00011A) border-box;
+    border: 1.8px solid transparent;
+    border-bottom: none;
+    border-radius: 20px;
+}
+
+
+.cards-2 {
+    width: 30%;
+    height: 400px;
+    /*Degradados de borde*/
+    position: relative;
+    display: inline-block;
+    background: linear-gradient(#00011A 0%, #00011A 100%) padding-box,
+                linear-gradient(90deg, #08F4FA, #4200F9, #00011A) border-box;
+    border: 1.8px solid transparent;
+    border-right: none;
+    border-radius: 20px;
+}
+
+.cards-3 {
+    width: 30%;
+    height: 400px;
+    /*Degradados de borde*/
+    position: relative;
+    display: inline-block;
+    background: linear-gradient(#00011A 0%, #00011A 100%) padding-box,
+                linear-gradient(0deg, #08F4FA, #4200F9, #00011A) border-box;
+    border: 1.8px solid transparent;
+    border-top: none;
+    border-radius: 20px;
+}
+
+.cards-4 {
+    width: 30%;
+    height: 400px;
+    /*Degradados de borde*/
+    position: relative;
+    display: inline-block;
+    background: linear-gradient(#00011A 0%, #00011A 100%) padding-box,
+                linear-gradient(280deg, #08F4FA, #4200F9, #00011A) border-box;
+    border: 1.8px solid transparent;
+    border-left: none;
+    border-radius: 20px;
+}
